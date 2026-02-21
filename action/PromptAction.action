@@ -1,0 +1,11 @@
+# Goal
+string prompt
+uint32 timeout_ms
+uint32 finished_trigger_time_ms
+---
+# Result
+bool success
+string reason
+---
+# Feedback (none)
+

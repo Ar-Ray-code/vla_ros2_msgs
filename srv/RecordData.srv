@@ -1,0 +1,7 @@
+# Request: start a new recording episode
+string prompt       # Task description (natural language instruction)
+---
+# Response
+bool success
+float64 duration_sec  # always 0.0 on start
+string reason
