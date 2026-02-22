@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.8)
-project(vla_ros2_msgs)
+project(vla_msgs)
 
 if(NOT CMAKE_CXX_STANDARD)
   set(CMAKE_CXX_STANDARD 17)

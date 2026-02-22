@@ -1,2 +1,2 @@
-# vla_ros2_msgs
+# vla_msgs
 VLA action definition for ROS 2 integration

@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <package format="3">
-  <name>vla_ros2_msgs</name>
+  <name>vla_msgs</name>
   <version>0.0.1</version>
   <description>VLA action definition for ROS 2 integration</description>
 
